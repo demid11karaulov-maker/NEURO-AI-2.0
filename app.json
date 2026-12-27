@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "NEURO AI 2.0",
+    "slug": "neuro-ai-2",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": { "package": "com.neuroai.mobile" },
+    "ios": { "bundleIdentifier": "com.neuroai.mobile" }
+  }
+}
